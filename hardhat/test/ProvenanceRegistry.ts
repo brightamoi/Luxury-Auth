@@ -239,7 +239,7 @@ describe("ProvenanceRegistry", function () {
 
   describe("View functions", function () {
     it("reverts getCurrentOwner for an item with no history", async function () {
-      // Item id 1 was never registered in this test
+      // Item id 1 was never registered in this test #2 
       await expect(registry.getCurrentOwner(1)).to.be.revertedWith("No ownership history");
     });
 
